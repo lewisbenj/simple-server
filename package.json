@@ -1,0 +1,11 @@
+{
+  "name": "complex-server",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.13.0",
+    "mongoose": "^7.0.3",
+    "redis": "^4.6.5",
+    "axios": "^1.3.4"
+  }
+}
